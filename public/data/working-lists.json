@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T21:50:49.647Z",
+  "fetchedAt": "2026-12-01T04:47:07.259Z",
   "gpsSvns": [
     44,
     48,
@@ -141,6 +141,6 @@
   "sources": {
     "gps": "USCG GPS 32",
     "glonass": "GLONASS IAC 24",
-    "weather": "saved weather 75"
+    "weather": "CelesTrak weather 75"
   }
 }
